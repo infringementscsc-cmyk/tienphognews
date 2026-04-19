@@ -3,8 +3,8 @@ import { Mail, MapPin, Phone } from "lucide-react";
 import { buildMetadata } from "@/lib/metadata";
 
 export const metadata = buildMetadata({
-  title: "Contact | Thanh Nien Newspaper",
-  description: "Contact the Thanh Nien Newspaper newsroom, editorial desk, and digital publishing team.",
+  title: "Contact | Tien Phong Newspaper",
+  description: "Contact the Tien Phong Newspaper newsroom, editorial desk, and digital publishing team.",
   path: "/contact",
 });
 

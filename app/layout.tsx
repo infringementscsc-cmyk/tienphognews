@@ -18,9 +18,9 @@ const sourceSans = Source_Sans_3({
 });
 
 export const metadata: Metadata = buildMetadata({
-  title: "Thanh Nien Newspaper",
+  title: "Tien Phong Newspaper",
   description:
-    "Thanh Nien Newspaper is a premium digital newsroom covering world affairs, business, politics, technology, culture, and more.",
+    "Tien Phong Newspaper is a premium digital newsroom covering world affairs, business, politics, technology, culture, and more.",
 });
 
 export default function RootLayout({

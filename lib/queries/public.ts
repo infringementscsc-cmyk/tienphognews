@@ -28,13 +28,13 @@ const postSelect = `
 export async function getSiteSettings() {
   if (!isConfigured()) {
     return {
-      site_name: "Thanh Nien Newspaper",
+      site_name: "Tien Phong Newspaper",
       logo_url: null,
       favicon_url: null,
-      footer_text: "Thanh Nien Newspaper. Global reporting with editorial clarity.",
+      footer_text: "Tien Phong Newspaper. Global reporting with editorial clarity.",
       contact_email: "info@thanhniennewspaper.com",
       social_links: {},
-      default_seo_title: "Thanh Nien Newspaper",
+      default_seo_title: "Tien Phong Newspaper",
       default_seo_description:
         "Premium digital coverage across world affairs, business, politics, and culture.",
     } as SiteSettings;
@@ -51,13 +51,13 @@ export async function getSiteSettings() {
   return (
     (data as SiteSettings | null) ?? {
       id: "default",
-      site_name: "Thanh Nien Newspaper",
+      site_name: "Tien Phong Newspaper",
       logo_url: null,
       favicon_url: null,
-      footer_text: "Thanh Nien Newspaper. Global reporting with editorial clarity.",
+      footer_text: "Tien Phong Newspaper. Global reporting with editorial clarity.",
       contact_email: "info@thanhniennewspaper.com",
       social_links: {},
-      default_seo_title: "Thanh Nien Newspaper",
+      default_seo_title: "Tien Phong Newspaper",
       default_seo_description:
         "Premium digital coverage across world affairs, business, politics, and culture.",
       updated_at: new Date().toISOString(),

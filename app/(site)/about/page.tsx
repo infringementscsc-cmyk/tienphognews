@@ -1,9 +1,9 @@
 import { buildMetadata } from "@/lib/metadata";
 
 export const metadata = buildMetadata({
-  title: "About | Thanh Nien Newspaper",
+  title: "About | Tien Phong Newspaper",
   description:
-    "Learn about Thanh Nien Newspaper, its editorial mission, newsroom standards, and digital publishing approach.",
+    "Learn about Tien Phong Newspaper, its editorial mission, newsroom standards, and digital publishing approach.",
   path: "/about",
 });
 
@@ -15,7 +15,7 @@ export default function AboutPage() {
         <h1 className="mt-4 text-5xl font-black">A modern editorial product built for daily readership.</h1>
         <div className="prose-news mt-8">
           <p>
-            Thanh Nien Newspaper is designed as a premium digital newsroom with a clear editorial
+            Tien Phong Newspaper is designed as a premium digital newsroom with a clear editorial
             hierarchy, fast scanning patterns, and structured reporting across public affairs,
             business, technology, culture, and social issues.
           </p>

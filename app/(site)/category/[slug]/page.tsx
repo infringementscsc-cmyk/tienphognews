@@ -16,18 +16,18 @@ export async function generateMetadata({
 
   if (!data.category) {
     return buildMetadata({
-      title: "Category | Thanh Nien Newspaper",
-      description: "Browse category coverage from Thanh Nien Newspaper.",
+      title: "Category | Tien Phong Newspaper",
+      description: "Browse category coverage from Tien Phong Newspaper.",
       path: `/category/${slug}`,
       noIndex: true,
     });
   }
 
   return buildMetadata({
-    title: `${data.category.name} | Thanh Nien Newspaper`,
+    title: `${data.category.name} | Tien Phong Newspaper`,
     description:
       data.category.description ||
-      `Latest ${data.category.name.toLowerCase()} coverage from Thanh Nien Newspaper.`,
+      `Latest ${data.category.name.toLowerCase()} coverage from Tien Phong Newspaper.`,
     path: `/category/${slug}`,
   });
 }

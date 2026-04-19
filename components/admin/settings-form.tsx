@@ -21,7 +21,7 @@ export function SettingsForm({ initialData }: { initialData?: SiteSettings | nul
   const form = useForm<SettingsFormValues>({
     resolver: zodResolver(settingsSchema),
     defaultValues: {
-      site_name: initialData?.site_name || "Thanh Nien Newspaper",
+      site_name: initialData?.site_name || "Tien Phong Newspaper",
       logo_url: initialData?.logo_url || "",
       favicon_url: initialData?.favicon_url || "",
       footer_text: initialData?.footer_text || "",

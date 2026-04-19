@@ -11,7 +11,7 @@ export function FooterBrand({ settings }: { settings: SiteSettings }) {
     <footer className="mt-20 border-t border-foreground bg-primary text-primary-foreground">
       <div className="container-shell grid gap-10 py-14 md:grid-cols-[1.4fr_0.9fr_0.9fr_1fr]">
         <div>
-          <p className="eyebrow text-primary-foreground/60">Thanh Nien Newspaper</p>
+          <p className="eyebrow text-primary-foreground/60">Tien Phong Newspaper</p>
           <h2 className="mt-4 text-3xl font-black">{settings.site_name}</h2>
           <p className="mt-4 max-w-md text-primary-foreground/78">
             {settings.footer_text ||
@@ -55,7 +55,7 @@ export function FooterBrand({ settings }: { settings: SiteSettings }) {
         </div>
       </div>
       <div className="border-t border-primary-foreground/10 py-4 text-center text-sm text-primary-foreground/70">
-        Copyright {"\u00A9"} {new Date().getFullYear()} Thanh Nien Newspaper Joint Stock Company. All rights reserved.
+        Copyright {"\u00A9"} {new Date().getFullYear()} Tien Phong Newspaper. All rights reserved.
       </div>
     </footer>
   );

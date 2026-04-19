@@ -15,10 +15,10 @@ export async function generateMetadata({
   const data = await getTagPageData(slug);
 
   return buildMetadata({
-    title: data.tag ? `${data.tag.name} | Thanh Nien Newspaper` : "Tag | Thanh Nien Newspaper",
+    title: data.tag ? `${data.tag.name} | Tien Phong Newspaper` : "Tag | Tien Phong Newspaper",
     description: data.tag
-      ? `Articles tagged ${data.tag.name} on Thanh Nien Newspaper.`
-      : "Browse tagged reporting from Thanh Nien Newspaper.",
+      ? `Articles tagged ${data.tag.name} on Tien Phong Newspaper.`
+      : "Browse tagged reporting from Tien Phong Newspaper.",
     path: `/tag/${slug}`,
     noIndex: !data.tag,
   });

@@ -12,7 +12,7 @@ export function Footer({ settings }: { settings: SiteSettings }) {
       <div className="container-shell grid gap-10 py-12 md:grid-cols-[1.5fr_1fr_1fr]">
         <div>
           <p className="text-xs font-semibold uppercase tracking-[0.26em] text-primary-foreground/70">
-            Thanh Nien Newspaper
+            Tien Phong Newspaper
           </p>
           <h2 className="mt-4 text-3xl font-black">{settings.site_name}</h2>
           <p className="mt-4 max-w-md text-primary-foreground/80">

@@ -1,8 +1,8 @@
-# Thanh Nien Newspaper
+# Tien Phong Newspaper
 
 ## 1. Project Architecture Overview
 
-Thanh Nien Newspaper is a Next.js App Router application with two product surfaces:
+Tien Phong Newspaper is a Next.js App Router application with two product surfaces:
 
 - Public site under `/` for readers, category discovery, search, article detail pages, SEO metadata, sitemap generation, and newsletter capture.
 - Protected admin surface under `/admin` for staff login, dashboard analytics, article publishing, taxonomy management, media uploads, and site settings.

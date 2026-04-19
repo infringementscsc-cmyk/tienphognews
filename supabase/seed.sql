@@ -37,11 +37,11 @@ insert into public.site_settings (
   default_seo_description
 )
 values (
-  'Thanh Nien Newspaper',
-  'Thanh Nien Newspaper delivers premium digital reporting with a modern editorial voice and structured global coverage.',
+  'Tien Phong Newspaper',
+  'Tien Phong Newspaper delivers premium digital reporting with a modern editorial voice and structured global coverage.',
   'info@thanhniennewspaper.com',
   '{"twitter":"https://twitter.com","facebook":"https://facebook.com","instagram":"https://instagram.com"}'::jsonb,
-  'Thanh Nien Newspaper',
+  'Tien Phong Newspaper',
   'Premium digital coverage across world affairs, business, politics, technology, culture, and daily life.'
 )
 on conflict do nothing;

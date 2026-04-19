@@ -30,7 +30,7 @@ export function buildMetadata({
       title,
       description,
       url,
-      siteName: "Thanh Nien Newspaper",
+      siteName: "Tien Phong Newspaper",
       type: "article",
       images: [
         {

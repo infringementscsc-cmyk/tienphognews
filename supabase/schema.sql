@@ -105,7 +105,7 @@ create index if not exists post_tags_tag_id_idx on public.post_tags (tag_id);
 
 create table if not exists public.site_settings (
   id uuid primary key default gen_random_uuid(),
-  site_name text not null default 'Thanh Nien Newspaper',
+  site_name text not null default 'Tien Phong Newspaper',
   logo_url text,
   favicon_url text,
   footer_text text,

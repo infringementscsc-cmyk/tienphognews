@@ -5,8 +5,8 @@ import { buildMetadata } from "@/lib/metadata";
 import { searchPublishedPosts } from "@/lib/queries/public";
 
 export const metadata = buildMetadata({
-  title: "Search | Thanh Nien Newspaper",
-  description: "Search the Thanh Nien Newspaper archive and latest reporting.",
+  title: "Search | Tien Phong Newspaper",
+  description: "Search the Tien Phong Newspaper archive and latest reporting.",
   path: "/search",
 });
 

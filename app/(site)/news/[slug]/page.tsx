@@ -30,7 +30,7 @@ export async function generateMetadata({
 
   if (!post) {
     return buildMetadata({
-      title: "Article Not Found | Thanh Nien Newspaper",
+      title: "Article Not Found | Tien Phong Newspaper",
       description: "The requested article could not be found.",
       path: `/news/${slug}`,
       noIndex: true,
